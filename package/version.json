@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0-local",
+  "display_version": "1.0.0",
+  "shortcut_name": "AIGC-Polish-Assistant",
+  "shortcut_aliases": [
+    "AIGC-Polish-Assistant",
+    "PaperPass AIGC Polish Assistant"
+  ],
+  "shortcut_description": "\u542f\u52a8 AIGC \u8bba\u6587\u964d AI \u4e0e\u7cbe\u51c6\u6539\u5199\u52a9\u624b"
+}
